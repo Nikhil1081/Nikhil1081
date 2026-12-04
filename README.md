@@ -1,49 +1,29 @@
-<h1 align="center">Nikhil Vankala</h1>
+<div align="center">
 
-<p align="center">
-  <b>AI/ML Engineer · Software Engineer · Generative AI & LLM Applications</b><br>
-  <i>Turning LLM prototypes into systems that hold up in production.</i>
-</p>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=900&color=C8FF5A&center=true&vCenter=true&width=760&lines=AI%2FML+Engineer+%E2%9A%A1;Building+RAG+systems+that+actually+ship;LLM+pipelines+%C2%B7+FastAPI+%C2%B7+Docker+%C2%B7+CI%2FCD;Shipping+from+Bengaluru+%F0%9F%87%AE%F0%9F%87%B3)](https://git.io/typing-svg)
 
-<p align="center">
-  <a href="https://nikhil-portfolio-2026.web.app"><img src="https://img.shields.io/badge/Portfolio-C8FF5A?style=for-the-badge&logo=firebase&logoColor=black" /></a>
-  <a href="https://linkedin.com/in/nikhil-vankala"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:nikhilvankala2004@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+### Nikhil Vankala
 
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-nikhil--portfolio--2026-C8FF5A?style=for-the-badge&logo=firebase&logoColor=black)](https://nikhil-portfolio-2026.web.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-nikhil--vankala-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nikhil-vankala)
+[![Email](https://img.shields.io/badge/Email-Let's_talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nikhilvankala2004@gmail.com)
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 👋 About
-I'm finishing my **B.Tech in Computer Science and Business Systems** at GITAM (2027). I've completed three internships in AI/ML, Generative AI and enterprise banking technology.
-
-📍 Bengaluru, India
-🎓 CGPA 7.3
-🔭 RAG · LLM pipelines · evals · full-stack AI
-
-</td>
-<td width="50%" valign="top">
-
-### 🔭 Currently
-- 🤝 Open to **AI/ML and software engineering roles**
-- 🧩 Building **RAG systems and LLM pipelines**
-- 🧪 Focused on **AI testing and validation**
-
-### 🧭 How I work
-- 📏 **Evals before features**: if I can't measure an answer, I can't improve it
-- 🔍 **Retrieval before fine-tuning**: start cheap, go deeper when the numbers say so
-- 🚀 **Ship with CI/CD**: Docker and GitHub Actions from day one
-
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
-## 🧠 Stack
+## ⚙️ `whoami`
+
+```python
+class Nikhil:
+    role        = "AI/ML Engineer · Software Engineer"
+    location    = "Bengaluru, India 📍"
+    education   = "B.Tech CSBS @ GITAM (2027) · CGPA 7.3"
+    focus       = ["RAG", "LLM pipelines", "evals", "full-stack AI"]
+    currently   = "open to AI/ML & software engineering roles"
+```
+
+## 🧠 Core stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,fastapi,flask,pytorch,tensorflow,sklearn,pandas,docker,git,github,githubactions,firebase,gcp,aws,react,nextjs,ts,js,tailwind&theme=dark&perline=10" />
@@ -58,126 +38,48 @@ I'm finishing my **B.Tech in Computer Science and Business Systems** at GITAM (2
   <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square" />
   <img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=flat-square" />
   <img src="https://img.shields.io/badge/LiveKit-000000?style=flat-square&logo=livekit&logoColor=white" />
-  <img src="https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white" />
-  <img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white" />
 </p>
 
----
+## 🔭 Currently
 
-## 🗓️ Journey
+- 🤝 Looking for: AI/ML and software engineering roles
+- 🧩 Focus areas: RAG systems, LLM pipelines, AI testing and validation
+- 🚢 Shipping: FastAPI backends with Docker and CI/CD, deployed to Firebase, Cloud Run and Railway
 
-```mermaid
-timeline
-    title Path to AI/ML Engineering
-    2024 : AI program, IIT Kharagpur SpringFest : 3 end-to-end AI projects
-    2025 : Generative AI intern, Infosys Springboard : Prompt pipelines and an LLM text classifier
-    2026 : AI/ML intern, IBM SkillsBuild : 88% average accuracy across 5 datasets
-         : AI/ML intern, JMR Infotech : LLM pipelines for enterprise banking
-    2027 : B.Tech CSBS, GITAM : Next: AI/ML and software engineering roles
-```
+## 🚀 Featured projects
 
----
-
-## 🚀 Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 📚 Multimodal RAG Study Assistant
-Answers questions from **PDFs, notes, handwritten images and diagrams** using semantic embeddings and vector search.
-
-**Stack:** FastAPI · Gemini · ChromaDB · FAISS · React
-**Result:** sub-500 ms query responses
-
-[View on GitHub →](https://github.com/Nikhil1081)
-
-</td>
-<td width="50%" valign="top">
-
-### 🎤 AI Voice Interview Platform
-Asynchronous voice interviews with **recording, speech-to-text and LLM feedback reports**, plus an admin panel.
-
-**Stack:** Flask · OpenAI · Railway
-**Result:** 40% lower processing latency
-
-[View on GitHub →](https://github.com/Nikhil1081)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎥 AuraClave
-AI video meeting platform with **real-time multilingual subtitles** and AI-generated meeting notes.
-
-**Stack:** React 19 · TypeScript · LiveKit · WebRTC · Groq · Firebase
-**Status:** live on Firebase
-
-[View on GitHub →](https://github.com/Nikhil1081/AuraClave)
-
-</td>
-<td width="50%" valign="top">
-
-### 🗣️ J.A.R.V.I.S.
-A **low-latency, voice-enabled AI assistant** with a FastAPI backend and Next.js frontend.
-
-**Stack:** Next.js 15 · FastAPI · Groq · Web Speech API
-**Status:** deployed on Firebase
-
-[View on GitHub →](https://github.com/Nikhil1081)
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 📄 AI Resume & Portfolio Builder
-An ATS-optimised resume, cover letter and portfolio generator using LLMs, with **PDF export** and CI/CD across 3 deployment platforms.
-
-**Stack:** Flask · Docker · GCP Cloud Run · GitHub Actions · ReportLab
-
-[View on GitHub →](https://github.com/Nikhil1081)
-
-</td>
-</tr>
-</table>
-
----
+| Project | What it does | Stack | Impact |
+|---|---|---|---|
+| **[Multimodal RAG Study Assistant](https://github.com/Nikhil1081)** | Answers questions from PDFs, notes, handwritten images and diagrams | FastAPI · Gemini · ChromaDB · FAISS · React | Sub-500 ms query responses |
+| **[AI Voice Interview Platform](https://github.com/Nikhil1081)** | Async voice interviews with transcription and LLM feedback reports | Flask · OpenAI · Railway | 40% lower processing latency |
+| **[AuraClave](https://github.com/Nikhil1081/AuraClave)** | Video meetings with live multilingual subtitles and AI meeting notes | React 19 · TypeScript · LiveKit · Groq · Firebase | Live on Firebase |
+| **[J.A.R.V.I.S.](https://github.com/Nikhil1081)** | Low-latency voice assistant | Next.js 15 · FastAPI · Groq · Web Speech API | Deployed on Firebase |
+| **[AI Resume Builder](https://github.com/Nikhil1081)** | ATS-optimised resumes, cover letters and portfolios via LLMs | Flask · Docker · GCP Cloud Run · GitHub Actions | CI/CD across 3 platforms |
 
 ## 🗺️ How a RAG request flows
 
 ```mermaid
 flowchart LR
-    U[🧑 User query] --> E[Embed]
-    D[📄 PDFs · notes · images] --> C[Chunk + embed]
-    C --> V[(🗂️ FAISS / ChromaDB)]
+    U[User query] --> E[Embed]
+    D[PDFs · notes · images] --> C[Chunk + embed]
+    C --> V[(FAISS / ChromaDB)]
     E --> S{Semantic search}
     V --> S
     S --> R[Re-rank + context]
-    R --> L[🤖 LLM · Gemini / Groq]
-    L --> A[✅ Grounded answer]
+    R --> L[LLM · Gemini / Groq]
+    L --> A[Grounded answer ✓]
 ```
 
----
+## 🧭 How I work
 
-## 📊 Measured impact
+- **Evals before features.** If I can't measure an LLM answer, I can't improve it.
+- **Retrieval before fine-tuning.** Start cheap, then go deeper only when the numbers say so.
+- **Ship with CI/CD.** Every project gets Docker and GitHub Actions from day one.
 
-| Area | Result |
-|---|---|
-| Enterprise banking integration | 40% less integration time |
-| RAG query accuracy | +35%, across 500+ test cases |
-| Manual UAT effort | −50%, after converting 300+ test cases |
-| Model accuracy (5 datasets) | 88% average |
-| LLM hallucination rate | −30% through prompt workflow changes |
-| Query response time | sub-500 ms on the RAG study assistant |
+## 📬 Let's connect
 
----
-
-<div align="center">
-
-### 💬 Let's build something
-
-📬 [nikhilvankala2004@gmail.com](mailto:nikhilvankala2004@gmail.com) · 💼 [LinkedIn](https://linkedin.com/in/nikhil-vankala) · 🌐 [Portfolio](https://nikhil-portfolio-2026.web.app)
-
-</div>
+<p align="center">
+  <a href="https://nikhil-portfolio-2026.web.app"><img src="https://img.shields.io/badge/Portfolio-C8FF5A?style=for-the-badge&logo=googlechrome&logoColor=black" /></a>
+  <a href="https://linkedin.com/in/nikhil-vankala"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:nikhilvankala2004@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
