@@ -1,0 +1,38 @@
+NIKHIL VANKALA
+AI/ML & Software Engineering | Bengaluru, India
+nikhilvankala2004@gmail.com | https://github.com/Nikhil1081
+https://linkedin.com/in/nikhil-vankala
+
+EDUCATION
+GITAM | B.Tech in Computer Science and Business Systems | Expected 2027
+
+EXPERIENCE
+JMR Infotech | AI/ML Intern | 2026
+Worked on LLM pipelines for enterprise banking applications.
+
+IBM SkillsBuild | AI/ML Intern | 2026
+Evaluated machine learning models across five datasets.
+
+Infosys Springboard | Generative AI Intern | 2025
+Built prompt pipelines and an LLM-based text classifier.
+
+SELECTED PROJECTS
+BankPilot AI | Python, FastAPI, SQLite
+Built a synthetic banking case review prototype with policy checks,
+human escalation and a separate browser demo. Evaluated a logistic
+regression model using a held-out set of simulated cases.
+https://github.com/Nikhil1081/BankPilot-AI
+
+Multimodal Study Assistant | FastAPI, React, Gemini
+Built a retrieval pipeline for PDFs, handwritten notes and diagrams
+that links generated study answers to their sources.
+https://github.com/Nikhil1081/multimodal_rag_chatbot
+
+AuraClave | React, TypeScript, LiveKit
+Combined team chat and video meetings in a shared workspace.
+https://github.com/Nikhil1081/AuraClave
+
+SKILLS
+Python, Java, SQL, TypeScript, PyTorch, scikit-learn, FastAPI,
+Spring Boot, React, PostgreSQL, Docker, GitHub Actions
+
