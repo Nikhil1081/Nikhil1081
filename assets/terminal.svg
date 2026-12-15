@@ -20,7 +20,7 @@ text{font-family:'JetBrains Mono',Consolas,monospace;font-size:18px}
 <text x="32" y="148" class="l l3"><tspan class="p">nikhil ❯ </tspan><tspan class="c">cat focus.txt</tspan></text>
 <text x="32" y="176" class="l l4 o">AI you can verify: banking case review · cited retrieval · human-in-the-loop</text>
 <text x="32" y="216" class="l l5"><tspan class="p">nikhil ❯ </tspan><tspan class="c">ls ~/shipped</tspan></text>
-<text x="32" y="244" class="l l6 o">BankPilot-AI/  LedgerLens/  AuraClave/  multimodal_rag_chatbot/  voice-interview-app/</text>
+<text x="32" y="244" class="l l6 o">BankPilot-AI/  LedgerLens/  AuraClave/  multimodal_rag_chatbot/  VoxLens/</text>
 <text x="32" y="284" class="l l7"><tspan class="p">nikhil ❯ </tspan><tspan class="c">./status --hiring</tspan></text>
 <text x="32" y="312" class="l l8"><tspan class="p">● </tspan><tspan class="c">open to AI/ML · software engineering · banking AI roles</tspan><tspan class="p cur"> █</tspan></text>
 </svg>

@@ -90,9 +90,9 @@ flowchart LR
 <sub><code>Gemini</code> <code>FastAPI</code> <code>React</code> <code>ChromaDB</code></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Nikhil1081/voice-interview-app"><img src="./assets/voice-card.svg" width="100%" alt="Voice Interview App" /></a>
-<p><b>Voice Interview App</b><br/>Record answers to interview questions and replay them in a reviewer dashboard.</p>
-<sub><code>Python</code> <code>Flask</code> <code>Browser audio</code></sub>
+<a href="https://github.com/Nikhil1081/VoxLens"><img src="./assets/voice-card.svg" width="100%" alt="VoxLens" /></a>
+<p><b>VoxLens</b><br/>Record spoken interview answers under live camera proctoring; switching tabs auto-submits.</p>
+<sub><code>Python</code> <code>Flask</code> <code>Groq</code> <code>Camera API</code></sub>
 </td>
 </tr>
 </table>
