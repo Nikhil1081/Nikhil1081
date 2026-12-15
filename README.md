@@ -7,7 +7,7 @@
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-080e10?style=for-the-badge&logo=firefoxbrowser&logoColor=C8FF5A)](https://nikhil-portfolio-2026.web.app)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-080e10?style=for-the-badge&logo=linkedin&logoColor=C8FF5A)](https://linkedin.com/in/nikhil-vankala)
 [![Email](https://img.shields.io/badge/EMAIL-080e10?style=for-the-badge&logo=gmail&logoColor=C8FF5A)](mailto:nikhilvankala2004@gmail.com)
-[![Résumé](https://img.shields.io/badge/R%C3%89SUM%C3%89-C8FF5A?style=for-the-badge&logo=readthedocs&logoColor=080e10)](https://github.com/Nikhil1081/Nikhil1081/raw/refs/heads/main/Nikhil-Vankala.txt)
+[![Résumé](https://img.shields.io/badge/R%C3%89SUM%C3%89_PDF-C8FF5A?style=for-the-badge&logo=adobeacrobatreader&logoColor=080e10)](https://github.com/Nikhil1081/Nikhil1081/blob/main/Nikhil-Vankala-Resume.pdf)
 
 <br/>
 
@@ -27,7 +27,7 @@
 <tr>
 <td width="25%" align="center"><h3>🏢</h3><b>Founder & CEO</b><br/><sub><a href="https://aura-clave.vercel.app">AuraClave</a></sub></td>
 <td width="25%" align="center"><h3>🏦</h3><b>Banking AI</b><br/><sub>BankPilot · LedgerLens</sub></td>
-<td width="25%" align="center"><h3>🧪</h3><b>3 internships</b><br/><sub>JMR · IBM · Infosys</sub></td>
+<td width="25%" align="center"><h3>🧪</h3><b>4 internships</b><br/><sub>JMR · IBM · Infosys · SkillWinner</sub></td>
 <td width="25%" align="center"><h3>🎓</h3><b>B.Tech CSBS</b><br/><sub>GITAM · 2027</sub></td>
 </tr>
 </table>
@@ -121,6 +121,7 @@ flowchart LR
 | **JMR Infotech** · 2026 | AI/ML Intern | Worked on LLM pipelines for enterprise banking |
 | **IBM SkillsBuild** · 2026 | AI/ML Intern | Evaluated machine learning models across five datasets |
 | **Infosys Springboard** · 2025 | Generative AI Intern | Built prompt pipelines and an LLM text classifier |
+| **SkillWinner (IIT Kharagpur SpringFest)** · 2024 | AI Intern | 160-hour AI program, three end-to-end projects |
 
 ## ![05](https://img.shields.io/badge/05-C8FF5A?style=for-the-badge) &nbsp;Stack
 
