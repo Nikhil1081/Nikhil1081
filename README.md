@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="./banner-animated.svg" alt="Nikhil Vankala · AI/ML and Software Engineering · Bengaluru, India" width="100%" />
+<img src="./banner-animated.svg?v=2" alt="Nikhil Vankala · AI/ML and Software Engineering · Bengaluru, India" width="100%" />
 
 **Open to AI/ML and software engineering roles**  
 B.Tech in Computer Science and Business Systems · GITAM · Class of 2027
 
-[Portfolio](https://nikhil-portfolio-2026.web.app) · [LinkedIn](https://linkedin.com/in/nikhil-vankala) · [Email](mailto:nikhilvankala2004@gmail.com) · [Résumé (TXT)](https://github.com/Nikhil1081/Nikhil1081/raw/refs/heads/main/Nikhil-Vankala.txt)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0B1514?style=for-the-badge&logo=firefoxbrowser&logoColor=C8FF5A)](https://nikhil-portfolio-2026.web.app) · [![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1514?style=for-the-badge&logoColor=C8FF5A)](https://linkedin.com/in/nikhil-vankala) · [![Email](https://img.shields.io/badge/Email-0B1514?style=for-the-badge&logo=gmail&logoColor=C8FF5A)](mailto:nikhilvankala2004@gmail.com) · [![Résumé (TXT)](https://img.shields.io/badge/R%C3%A9sum%C3%A9_TXT-0B1514?style=for-the-badge&logoColor=C8FF5A)](https://github.com/Nikhil1081/Nikhil1081/raw/refs/heads/main/Nikhil-Vankala.txt)
 
 </div>
 
 I’m Nikhil. I build AI tools for people who need to verify an answer. A student can trace an explanation back to a handwritten page. A banking reviewer can see why a case needs human attention.
 
-## BankPilot AI
+## ![01](https://img.shields.io/badge/01-C8FF5A?style=for-the-badge) BankPilot AI
 
 **[Try the browser demo](https://nikhil1081.github.io/BankPilot-AI/)** · [Explore the server code](https://github.com/Nikhil1081/BankPilot-AI) · [Read the tests](https://github.com/Nikhil1081/BankPilot-AI/blob/main/test_backend.py) · [CI runs](https://github.com/Nikhil1081/BankPilot-AI/actions)
 
@@ -38,7 +38,7 @@ The logistic regression model trains on **1,800 simulated examples**. I use **60
 
 </details>
 
-## Selected projects
+## ![02](https://img.shields.io/badge/02-C8FF5A?style=for-the-badge) Selected projects
 
 | Project | What you can do | Core tools |
 | :--- | :--- | :--- |
@@ -48,13 +48,13 @@ The logistic regression model trains on **1,800 simulated examples**. I use **60
 
 **How I check retrieval** · In LedgerLens, I pair reference questions with expected policy pages. If an answer is wrong, I can first check whether the search returned the right page. [Evaluation design](https://github.com/Nikhil1081/LedgerLens#architecture)
 
-## Experience
+## ![03](https://img.shields.io/badge/03-C8FF5A?style=for-the-badge) Experience
 
 - **JMR Infotech · AI/ML Intern · 2026** — Worked on LLM pipelines for enterprise banking.
 - **IBM SkillsBuild · AI/ML Intern · 2026** — Evaluated machine learning models across five datasets.
 - **Infosys Springboard · Generative AI Intern · 2025** — Built prompt pipelines and an LLM text classifier.
 
-## Tools I use
+## ![04](https://img.shields.io/badge/04-C8FF5A?style=for-the-badge) Tools I use
 
 **AI & data** · Python, PyTorch, scikit-learn, SQL, FAISS, ChromaDB  
 **Applications** · FastAPI, Spring Boot, React, TypeScript, PostgreSQL  
