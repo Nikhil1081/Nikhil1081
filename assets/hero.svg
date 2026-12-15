@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<title>Nikhil Vankala | Founder of AuraClave | AI/ML and Software Engineering</title>
+<style>
+.mono{font-family:'JetBrains Mono',Consolas,monospace}
+.sans{font-family:'Segoe UI',Arial,Helvetica,sans-serif}
+.k{fill:#c8ff5a}.w{fill:#f6f8ef}.m{fill:#7f9a90}
+.name{font-weight:800;font-size:84px;letter-spacing:-3px}
+.cap{font-size:15px;letter-spacing:4px}
+.node{font-size:13px;letter-spacing:1px}
+.r1,.r2,.r3{opacity:0}
+.r1{animation:rot 12s infinite 0s}.r2{animation:rot 12s infinite 4s}.r3{animation:rot 12s infinite 8s}
+@keyframes rot{0%{opacity:0;transform:translateY(8px)}4%,29%{opacity:1;transform:translateY(0)}33%,100%{opacity:0;transform:translateY(-8px)}}
+.blink{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+.ring{transform-origin:930px 210px;animation:spin 40s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.glow{animation:g 3s ease-in-out infinite}@keyframes g{50%{opacity:.35}}
+.scan{animation:scan 6s linear infinite}@keyframes scan{0%{transform:translateY(-20px)}100%{transform:translateY(440px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.r1{opacity:1}.pulse{display:none}}
+</style>
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#2c4238"/></pattern>
+<radialGradient id="halo" cx="930" cy="210" r="300" gradientUnits="userSpaceOnUse"><stop stop-color="#16402c"/><stop offset="1" stop-color="#080e10" stop-opacity="0"/></radialGradient>
+<linearGradient id="sl" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#c8ff5a" stop-opacity="0"/><stop offset=".5" stop-color="#c8ff5a" stop-opacity=".07"/><stop offset="1" stop-color="#c8ff5a" stop-opacity="0"/></linearGradient>
+<path id="p1" d="M770 110 C 840 110, 860 210, 930 210"/>
+<path id="p2" d="M770 310 C 840 310, 860 210, 930 210"/>
+<path id="p3" d="M930 210 C 1000 210, 1010 110, 1090 110"/>
+<path id="p4" d="M930 210 C 1000 210, 1010 310, 1090 310"/>
+</defs>
+<rect width="1200" height="420" rx="24" fill="#080e10"/>
+<rect width="1200" height="420" rx="24" fill="url(#grid)" opacity=".6"/>
+<circle cx="930" cy="210" r="300" fill="url(#halo)"/>
+<rect class="scan" x="0" y="0" width="1200" height="40" fill="url(#sl)"/>
+<rect x="1" y="1" width="1198" height="418" rx="23" fill="none" stroke="#1f3a2e"/>
+
+<!-- left: identity -->
+<text x="64" y="86" class="mono cap k">FOUNDER · AURACLAVE  //  AI/ML ENGINEER</text>
+<text x="60" y="180" class="sans name w">Nikhil</text>
+<text x="60" y="262" class="sans name w">Vankala<tspan class="k">.</tspan></text>
+<g class="mono" font-size="20">
+  <text x="64" y="318" class="m">&gt;</text>
+  <text x="88" y="318" class="w r1">building AI that shows its evidence</text>
+  <text x="88" y="318" class="w r2">banking workflows with a human in the loop</text>
+  <text x="88" y="318" class="w r3">retrieval you can trace back to the page</text>
+</g>
+<text x="64" y="370" class="mono cap m">GITAM · B.TECH CSBS · CLASS OF 2027 · INDIA</text>
+
+<!-- right: evidence pipeline -->
+<g class="ring"><circle cx="930" cy="210" r="182" fill="none" stroke="#3f5f52" stroke-dasharray="2 10"/></g>
+<circle cx="930" cy="210" r="140" fill="none" stroke="#1f3a2e"/>
+<g fill="none" stroke="#3f5f52" stroke-width="1.5">
+  <use href="#p1"/><use href="#p2"/><use href="#p3"/><use href="#p4"/>
+</g>
+<g class="pulse" fill="#c8ff5a">
+  <circle r="4"><animateMotion dur="3s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+  <circle r="4"><animateMotion dur="3s" begin="1.5s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+  <circle r="4"><animateMotion dur="3s" begin=".8s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
+  <circle r="4"><animateMotion dur="3s" begin="2.2s" repeatCount="indefinite"><mpath href="#p4"/></animateMotion></circle>
+</g>
+<g class="mono node">
+  <rect x="690" y="92" width="80" height="36" rx="8" fill="#0c1a16" stroke="#3f5f52"/><text x="730" y="115" text-anchor="middle" class="w">DATA</text>
+  <rect x="690" y="292" width="80" height="36" rx="8" fill="#0c1a16" stroke="#3f5f52"/><text x="730" y="315" text-anchor="middle" class="w">POLICY</text>
+  <circle cx="930" cy="210" r="46" fill="#0c1a16" stroke="#c8ff5a" stroke-width="2"/>
+  <circle class="glow" cx="930" cy="210" r="56" fill="none" stroke="#c8ff5a" stroke-opacity=".5"/>
+  <text x="930" y="206" text-anchor="middle" class="k" font-size="12">MODEL</text>
+  <text x="930" y="223" text-anchor="middle" class="m" font-size="10">+ CITES</text>
+  <rect x="1090" y="92" width="88" height="36" rx="8" fill="#0c1a16" stroke="#3f5f52"/><text x="1134" y="115" text-anchor="middle" class="w">ANSWER</text>
+  <rect x="1090" y="292" width="88" height="36" rx="8" fill="#c8ff5a"/><text x="1134" y="315" text-anchor="middle" fill="#080e10" font-weight="700">HUMAN</text>
+</g>
+<text x="1134" y="356" text-anchor="middle" class="mono m" font-size="11" letter-spacing="2">REVIEW</text>
+<text x="1160" y="400" text-anchor="end" class="mono m" font-size="12">status: <tspan class="k">open to AI/ML roles</tspan><tspan class="k blink"> █</tspan></text>
+</svg>
